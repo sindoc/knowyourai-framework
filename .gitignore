@@ -21,6 +21,7 @@
 # Ignore backup files
 *~
 *.bak
+.DS_Store
 
 # Python
 __pycache__/
@@ -29,4 +30,3 @@ __pycache__/
 
 # Generated proto stubs (compile on deploy)
 generated/
-
